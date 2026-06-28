@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AURA HOME | Defined by Intentionality</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-surface": "#1c1b1b", primary: "#161717", "secondary-container": "#e5e2e1", "on-secondary-fixed": "#1c1b1b", "primary-fixed-dim": "#c8c6c5", "on-error": "#ffffff", "tertiary-fixed-dim": "#c9c6c3", secondary: "#5f5e5e", "inverse-on-surface": "#f4f0ef", "surface-container-low": "#f7f3f2", "surface-container-lowest": "#ffffff", "secondary-fixed": "#e5e2e1", "on-background": "#1c1b1b", "on-primary-container": "#939292", "surface-container": "#f1edec", "on-secondary": "#ffffff", "on-secondary-container": "#656464", error: "#ba1a1a", "on-tertiary-fixed": "#1c1b1a", "on-tertiary-container": "#95928f", "surface-container-high": "#ebe7e7", "surface-variant": "#e5e2e1", "on-tertiary-fixed-variant": "#484644", "surface-bright": "#fdf8f8", "on-secondary-fixed-variant": "#474646", "on-primary": "#ffffff", "surface-container-highest": "#e5e2e1", surface: "#fdf8f8", "on-surface-variant": "#444748", "error-container": "#ffdad6", "primary-container": "#2b2b2b", "secondary-fixed-dim": "#c9c6c5", "tertiary-fixed": "#e6e2de", "on-tertiary": "#ffffff", "inverse-primary": "#c8c6c5", "on-primary-fixed-variant": "#474746", "primary-fixed": "#e4e2e1", "on-error-container": "#93000a", "outline-variant": "#c4c7c7", "on-primary-fixed": "#1b1c1c", tertiary: "#171715", "tertiary-container": "#2c2b29", outline: "#747878", "surface-dim": "#ddd9d8", "surface-tint": "#5f5e5e", "inverse-surface": "#313030", background: "#fdf8f8"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}, spacing: {"margin-mobile": "20px", "stack-lg": "80px", "margin-desktop": "64px", gutter: "24px", "stack-md": "32px", "stack-sm": "16px", unit: "8px", "container-max": "1280px"}, fontFamily: {"label-sm": ["Montserrat"], "label-md": ["Montserrat"], "display-lg-mobile": ["Playfair Display"], "headline-md": ["Playfair Display"], "body-md": ["Montserrat"], "headline-sm": ["Playfair Display"], "body-lg": ["Montserrat"], "display-lg": ["Playfair Display"], headline: ["Playfair Display"], display: ["Playfair Display"], body: ["Montserrat"], label: ["Montserrat"]}, fontSize: {"label-sm": ["12px", {lineHeight: "1.2", letterSpacing: "0.03em", fontWeight: "500"}], "label-md": ["14px", {lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "600"}], "display-lg-mobile": ["36px", {lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "600"}], "headline-md": ["32px", {lineHeight: "1.3", fontWeight: "500"}], "body-md": ["16px", {lineHeight: "1.6", fontWeight: "400"}], "headline-sm": ["24px", {lineHeight: "1.4", fontWeight: "500"}], "body-lg": ["18px", {lineHeight: "1.6", letterSpacing: "0.01em", fontWeight: "400"}], "display-lg": ["48px", {lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "600"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 30px 60px -12px rgba(26, 28, 26, 0.04);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-secondary-container selection:text-primary">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-sm max-w-container-max mx-auto">
+<!-- Left: Navigation Links (Desktop) -->
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-md text-label-md uppercase tracking-widest text-primary border-b border-primary pb-1" href="#">Collections</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-secondary hover:text-primary transition-colors duration-300" href="#">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-secondary hover:text-primary transition-colors duration-300" href="#">Story</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-secondary hover:text-primary transition-colors duration-300" href="#">Showroom</a>
+</div>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Center: Brand Identity -->
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary italic">AURA HOME</h1>
+</div>
+<!-- Right: Actions -->
+<div class="flex items-center gap-gutter">
+<div class="hidden md:flex items-center border-b border-outline-variant focus-within:border-primary transition-colors py-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-md w-32 font-label-md uppercase tracking-widest placeholder:text-secondary-fixed-dim" placeholder="Search" type="text"/>
+</div>
+<button class="relative hover:opacity-70 transition-opacity duration-200">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[870px] md:h-[972px] w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10s] scale-105 hover:scale-100 ease-out" data-alt="A serene, ultra-minimalist living room featuring a sculptural low-profile sofa in ivory bouclé. Large floor-to-ceiling windows reveal a soft, misty garden morning light. The walls are finished in a subtle warm lime-wash texture. A single monolithic black marble coffee table sits on a thick, cream wool rug. The aesthetic is high-end architectural digest style with a tranquil, light-mode palette of warm whites and soft greys." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2g_E6pat__P_sX4pLbmso1v1xs1VCc5xDjeiHx4IqL5ISlSk-IOsi4Q3vOZX4yNdx8eqXodQ_mgN0MN4DSCA6kfVOwDNG2Kx-qitF3AEA-Mv1zUneFTD2ZI7WR2gzqsL-bKVkoAKzsEy5LUnO_zjRR34xow4iSj2WhUjp6OJdhDPd84nwgc2iTVm9ORgjZZhwpb0_PrEnQjlwZ9QZnloDR0vfc-uqvtXwOERtLZVEqec8j3WW4cboGxeBXmqVmHjabkpkD1-KQKY')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/20 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-xl space-y-stack-sm" id="hero-content">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary opacity-0 translate-y-4 transition-all duration-700 ease-out">The Spring Edit</span>
+<h2 class="font-display-lg text-[42px] md:text-[72px] leading-tight text-primary opacity-0 translate-y-8 transition-all duration-1000 delay-200 ease-out">
+                        Spaces Built with <br/><em class="italic">Intentionality.</em>
+</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-md opacity-0 translate-y-4 transition-all duration-700 delay-500 ease-out">
+                        Curating a collection of timeless pieces that transform a house into a sanctuary of peace and modern elegance.
+                    </p>
+<div class="pt-stack-sm opacity-0 translate-y-4 transition-all duration-700 delay-700 ease-out">
+<button class="bg-primary text-on-primary px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-tertiary-fixed-variant transition-colors duration-300">
+                            Explore Collection
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Collections (Bento Style) -->
+<section class="py-stack-lg bg-surface">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Curated Spaces</h3>
+<p class="font-body-md text-secondary">Explore by environment</p>
+</div>
+<a class="hidden md:block font-label-md text-label-md uppercase tracking-widest border-b border-primary text-primary pb-1" href="#">View All Ranges</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-2 gap-gutter h-auto md:h-[800px]">
+<!-- Living Room - Large vertical -->
+<div class="md:col-span-7 md:row-span-2 relative group cursor-pointer overflow-hidden rounded">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A sophisticated living room vignette showcasing a beige linen armchair beside a tall, hand-turned oak floor lamp. Subtle sunlight creates long shadows on a light wood floor. A ceramic vase with dried branches sits on a floating shelf. The composition is calm and minimal, focusing on textures of wood, linen, and ceramic in a warm neutral palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQjXCI4OaBFoi6nkfOlyMS0-h6AXfTE1PPSixvmh_vH0mt3yo8xEAW1KbrxzifZqG01mOG__z4gXs4AnVPILQ9pG9FDLMduNaI-AM9Ut9lBN41eRq_z82y4v5i_0xkZs9Mnav_dx3E-xRRt0ZI_4bsiH-W-6sXieFwPFDFvZnrlDNH9JrMgMD-wCm1Ch_9y5W3sXOfyrrfk-fUSyWkskMJmEGeGhWtHeIJ0X4QlFMd3hGAWi8xteDTpzogM5G6zZo6V7fYYBhTP90')"></div>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-primary/20 transition-colors"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline-sm text-headline-sm mb-2">Living Room</h4>
+<p class="font-label-sm text-label-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-300">Shop The Series →</p>
+</div>
+</div>
+<!-- Bedroom - Wide -->
+<div class="md:col-span-5 md:row-span-1 relative group cursor-pointer overflow-hidden rounded">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A luxurious bedroom setting with layers of heavy white and charcoal linen bedding. The headboard is made of soft tan leather. A minimalist brass reading light is mounted on a cream-colored textured wall. The atmosphere is quiet, serene, and tactile, emphasizing high-quality natural fabrics and sophisticated craftsmanship." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAaQNX6gW32x5ahtfuFkrel-IuLduzBN6IBaXpOGjzhfgIL2UxGGsHgQul-Iv8V2B6vz6VCar_fHmCIccG6Rkc9gzPpv2HMcwYFGJUvZ_Yqxjpczg3r1DgdOKW-_5UgwE_EbWUt61Qcj65mUSboyKiW3orxm9KzgR8gNRsLVTOJ3KFQ5gtdoUxh9017OtQa1BRCaZl3j8WuOMpLIro6WsKnh74dzBudXrN7By5F1TFM2-gp4G9RFTh9fFY2a4d1HBCz5sW0_8ntKMA')"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline-sm text-headline-sm mb-2">Bedroom</h4>
+</div>
+</div>
+<!-- Kitchen/Dining - Wide -->
+<div class="md:col-span-5 md:row-span-1 relative group cursor-pointer overflow-hidden rounded">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A modern kitchen island made of honed grey travertine with minimalist matte black fixtures. Ceramic bowls and a carafe of water are arranged artfully on the stone surface. Warm light spills from an unseen window. The aesthetic is clean, professional, and sculptural, highlighting the beauty of natural stone and functional art." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiHDVFdoucp_YkMsyDXyhS_6qcO_u7L-BQnSIoJghzPPNYrv09VjiUi3V2jHk1jYmLQsVmHHGpCqFGr78_4n3N7qrjtLfByc0i2eK8vOMIV99VOALVVcaZEC9fBRzcgKDKeqWl5Sc4g7eJ-L6Z_UOUqTWE-ue_gkTEQiO3m9PpWfSd-5eeeFQdldc-Mp-z4NtyOxk66Y_1AlPU3E03WOG082hljfVR0IS6EXRjVpRKWz7ZwnMucMDepSCcEwm874JC2bacQWU5iLk')"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<h4 class="font-headline-sm text-headline-sm mb-2">Kitchen &amp; Dining</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Arrivals Carousel -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-stack-md text-center">
+<h3 class="font-headline-md text-headline-md text-primary">New Arrivals</h3>
+<p class="font-body-md text-secondary">The latest additions to the Aura aesthetic</p>
+</div>
+<div class="relative group">
+<div class="flex overflow-x-auto gap-gutter no-scrollbar pb-stack-sm scroll-smooth" id="product-carousel">
+<!-- Product Card 1 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-white editorial-shadow group/card cursor-pointer rounded overflow-hidden">
+<div class="h-[400px] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105" data-alt="A sculptural travertine table lamp with a minimalist conical linen shade. The base has unique natural pitting and texture. It is placed against a soft grey background in professional studio lighting, emphasizing its geometric silhouette and organic material quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaWFZElpDuG11ALc9WEycYEGDVr8D9fwPqt1X24BHRB7OFq4CTS4psSbjfxp48YJNYr194fttX9HyKy8l0rBctVKjFTGqjIH9V_V4AgKHCEE-efgFDAGBilp_7xfWTL_oWCHErvDdQkYr-YEpWUt53CC4ySZ6Qyt-EBEi1mNyVZ7ysapkcg-AhsfCpMOqJL2SZBABe8qmsy-SYL-A_HJJ9HJkYScP0TiwU6OAUjiFYLwsuuS9CZ6igHbn7QlQ-Myi2aSpNu_buEF0"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full">
+<span class="font-label-sm text-label-sm text-primary uppercase">New</span>
+</div>
+</div>
+<div class="p-stack-sm space-y-1">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Lighting</p>
+<h5 class="font-body-lg text-body-lg font-medium">Honed Travertine Lamp</h5>
+<p class="font-body-md text-primary">$420</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-white editorial-shadow group/card cursor-pointer rounded overflow-hidden">
+<div class="h-[400px] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105" data-alt="A set of organic-shaped ceramic nesting bowls in varying shades of cream, bone, and sand. The glaze is matte with subtle speckling. They are beautifully lit from the side to show off the uneven, handmade edges. High-end minimal pottery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtuK5h4h6NRkcr0zgQiqJE3zI38hrCADo3nLMLPm-8eSgTtBkSCls2SVbz7GZUZ4IrJL8Yv3FCBaaI4Vd9sdBWuevmz1aVAfqMoqbdwybW0UqRwzi_y8jSvbM8gzKc9fW5Wr21cWIadi9fEb8zXKSZMsA2SUxjU4H9FRVMQLsiWsh1oiITJXL0ax05jYc60aFGXwLsa_1MiYEWhQTP0N5gvQ4IG8EwLI1yhBTVjMIw4UZxxmlMQdNht7I85nBHYVdEAxkeS-dygPY"/>
+</div>
+<div class="p-stack-sm space-y-1">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Dining</p>
+<h5 class="font-body-lg text-body-lg font-medium">Organic Ceramic Bowls</h5>
+<p class="font-body-md text-primary">$185</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-white editorial-shadow group/card cursor-pointer rounded overflow-hidden">
+<div class="h-[400px] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105" data-alt="A thick, hand-woven wool throw blanket in a deep charcoal color with cream tassels. It is draped over a minimalist wooden bench. The image highlights the chunky knit texture and soft, high-quality fibers. The lighting is moody and warm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi2GIoXVCFdxa-QmTIO7_tte55qtl3NqeshO0aNraxA4GXGIyU0OS0XWvEk1qV59NxJl1l_khRAspWdzx91SEg1eVAv8qpaXnWJ7Qtc_gtdN4UXHnGTqRdPPa14In-mVpFsx5Y1x2NNKbJItwyWt3p-zNfeYxQF6OlMucBuzLwOMhQddhw5rGUY30EVTjWOgjEn0KPxElHVXNZFsm20_YI9hT2hH1VYlgpzXGEB70-LrxGwEqoCi-_tNfw7TlS4DA_kBKgWVPDqqs"/>
+</div>
+<div class="p-stack-sm space-y-1">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Textiles</p>
+<h5 class="font-body-lg text-body-lg font-medium">Hand-Woven Wool Throw</h5>
+<p class="font-body-md text-primary">$290</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="min-w-[280px] md:min-w-[320px] bg-white editorial-shadow group/card cursor-pointer rounded overflow-hidden">
+<div class="h-[400px] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105" data-alt="A minimalist solid oak stool with three tapered legs and a slightly curved seat. The wood grain is prominent and beautiful. It is positioned in a sunlit corner of a white-walled room, casting a soft shadow. Clean, Japanese-inspired craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb6waUSEmWuFuNCSB7yspGdbHPc133PfS7P-Z4inJGhYb04Y8cxdjiv1sXnChGe3IBs5lqv3eQtUy7m7ubNSHxCaEioTHpo04pgVoXkTIQ69sn4ThJZx7FU8xsNnkmCVQ293witHYmFdRBljLjF92Jfu9Fw-OOJm7_6GNnz6ChJSI4pH0Vk6Nh-kYoZdQTpcuE404hmiH2cpBaazgh3iAqaNTgcfXpKDGiC-9CJrcEfWU4WQ7RD8iIb_BbULNVtByqdBTQ6-KnWfI"/>
+</div>
+<div class="p-stack-sm space-y-1">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">Furniture</p>
+<h5 class="font-body-lg text-body-lg font-medium">The Sculpted Oak Stool</h5>
+<p class="font-body-md text-primary">$550</p>
+</div>
+</div>
+</div>
+<!-- Navigation buttons -->
+<button class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center editorial-shadow opacity-0 group-hover:opacity-100 transition-opacity duration-300" id="carousel-prev">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center editorial-shadow opacity-0 group-hover:opacity-100 transition-opacity duration-300" id="carousel-next">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Sustainable Craftsmanship Section -->
+<section class="py-stack-lg bg-surface">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-stack-lg">
+<div class="w-full md:w-1/2">
+<div class="relative">
+<img class="w-full h-[600px] object-cover rounded shadow-2xl" data-alt="A close-up, artistic shot of an artisan's hands working with raw clay on a potter's wheel. The scene is lit with warm, atmospheric light, highlighting the dust in the air and the texture of the material. It conveys a sense of slow, deliberate craftsmanship and dedication to tradition. The color palette is earth-toned and rich." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj2FhGIu7tR2fEGrnO0NxyBXahDoQcb3V3-Pp8tarCuUt6M9uRinNMIXwM9QvNG2zvVZQILcfDiI5YA8HvHKGi0VpBh4x_2I4XU_DY-5LwbJsCn_Bx_V9BQBbABKbX1o81JKJN-hZYp6fS0WKktqmv-LdH9x7czeUD6cZg-S6Goqz_lBOAXSRM0zCAQkCXJKRfnMjlJtEIYuzPpgl6oldpwxZTlMfhApK-AlqJmrmWBYa3RzO1YrHmYpfPtxCxLAdLC4N4kG4dqtk"/>
+<div class="absolute -bottom-10 -right-10 hidden md:block w-64 h-64 border-[1px] border-outline"></div>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-stack-sm">
+<span class="font-label-md text-label-md uppercase tracking-[0.2em] text-secondary">Our Ethos</span>
+<h2 class="font-display-lg text-display-lg text-primary">Crafted for a <br/><em class="italic">Lifetime of Living.</em></h2>
+<div class="h-px w-20 bg-primary"></div>
+<p class="font-body-lg text-body-lg text-secondary">
+                            We believe that luxury should not come at the cost of our planet. Every piece in our collection is sourced from artisans who prioritize sustainable materials and traditional techniques.
+                        </p>
+<p class="font-body-md text-secondary">
+                            From FSC-certified European oak to hand-spun organic linens, we ensure our supply chain is as transparent as our designs are clear. Aura Home isn't just about beautiful furniture; it's about a conscious commitment to enduring quality.
+                        </p>
+<div class="pt-4 flex gap-stack-sm">
+<button class="border border-primary text-primary px-8 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                                Learn Our Process
+                            </button>
+<button class="text-primary font-label-md text-label-md uppercase tracking-widest flex items-center gap-2 hover:translate-x-2 transition-transform duration-300">
+                                Read the Journal <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Journal Sneak Peek (Asymmetric Layout) -->
+<section class="py-stack-lg overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="md:w-1/3 pt-12">
+<h3 class="font-display-lg text-headline-md mb-stack-sm italic">The Aura Journal</h3>
+<p class="font-body-md text-secondary mb-stack-sm">Insights into the art of slow living and the philosophy of home.</p>
+</div>
+<div class="md:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<article class="space-y-4 group cursor-pointer">
+<div class="h-64 overflow-hidden rounded">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A moody editorial shot of a minimalist home library with floor-to-ceiling wooden shelves and a single leather Eames-style lounge chair. A warm lamp glows in the corner. The image evokes a feeling of intellectual calm and quiet reflection. Soft morning light enters through a small window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN3B0ZmZK1Fp6bxSlna8TOoOzxczhbEb-t2eK-RSUJvfAfZJTF7hJX4q7P_IWSNkbqUrtrnRcGVs7utV_Qm12Qgtqoikbot532Pt8cuwCXWCXrq-Mu3sk-m660EymfeoAc1XhgVZ0hAP7NZKLzUpAizvrDmi1ikGXJUtldv_V76SFoCDoQzH3sAOlxLsLVVl8cXpV8fzeeqRBcMX4nwAiBOr6xjP8sT1yX_OwHCulbYR3qUwya3uFiyH7i3AckAMZIJfdYg3sCT6s"/>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase">Design Philosophy</span>
+<h4 class="font-headline-sm text-[20px] group-hover:text-primary transition-colors">The Weight of Silence: Designing for Peace</h4>
+</article>
+<article class="space-y-4 group cursor-pointer translate-y-12">
+<div class="h-64 overflow-hidden rounded">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Macro photography of raw linen fabric showing the intricate weave and natural flax fibers. The texture is tactile and crisp. Soft neutral lighting emphasizes the beauty in the imperfection of the natural material. A high-fashion textile aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB-gANGPcwhwVnTBTqceFy9sr_b3uCseH5IppH0kzs02tp8woTU9Bls7i__5iYvV00_Z3KSr1HcwHU6CkfYU4lIEgSAFhnAoyUs6atYq7OKqu69dwmdsQjM-VKEa1PhzO78vVmqtzUnj-hq9kR_x1zzWWKJAVrXqrKzznCqWM50DoqOF_rWYSBR6c0tzTkyltdqb4IFlJ9OsTjREEAjZ2AqyB-KOMlj_LEJ14enOy98ZpqD-gHBnORoxhW_5zCOg2urDc-ASRmf9U"/>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase">Material Study</span>
+<h4 class="font-headline-sm text-[20px] group-hover:text-primary transition-colors">Why Linen is the Ultimate Living Textile</h4>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community -->
+<section class="py-stack-lg bg-primary text-on-primary">
+<div class="px-margin-mobile md:px-margin-desktop max-w-[800px] mx-auto text-center space-y-stack-sm">
+<h3 class="font-display-lg text-headline-md md:text-display-lg">Join the Sanctuary</h3>
+<p class="font-body-lg text-on-primary-container">Receive curated interior inspiration, early access to new collections, and stories from our artisans directly in your inbox.</p>
+<form class="flex flex-col md:flex-row gap-4 mt-stack-md">
+<input class="flex-grow bg-transparent border-b border-on-primary-container focus:border-white transition-colors py-3 text-body-lg focus:ring-0 placeholder:text-on-primary-container/50" placeholder="Your Email Address" type="email"/>
+<button class="bg-white text-primary px-10 py-3 font-label-md text-label-md uppercase tracking-widest hover:bg-secondary-fixed-dim transition-colors">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-on-surface w-full pt-stack-lg pb-stack-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-stack-sm">
+<h2 class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">AURA HOME</h2>
+<p class="font-body-md text-secondary dark:text-secondary-fixed-dim">Defined by Intentionality. Curating spaces that inspire a lifetime of presence.</p>
+<div class="flex gap-4">
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Philosophy</span>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Sustainability</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Craftsmanship</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Artisan Network</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">The Journal</a>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Customer Care</span>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Shipping</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Returns</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Care Guide</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-transform duration-200 hover:translate-x-1 cursor-pointer" href="#">Press</a>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2">Flagships</span>
+<p class="text-secondary dark:text-secondary-fixed-dim">New York, NY<br/>SoHo District</p>
+<p class="text-secondary dark:text-secondary-fixed-dim">Copenhagen, DK<br/>Vesterbro</p>
+</div>
+</div>
+<div class="mt-stack-lg border-t border-outline-variant/30 pt-stack-sm px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center text-label-sm text-secondary-fixed-dim">
+<p>© 2024 Aura Home. Defined by Intentionality.</p>
+<div class="flex gap-stack-sm mt-4 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Cookie Policy</a>
+</div>
+</div>
+</footer>
+<script>
+        // Hero Content Reveal Animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroElements = document.querySelectorAll('#hero-content > *');
+            heroElements.forEach(el => {
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Simple Carousel Logic
+        const carousel = document.getElementById('product-carousel');
+        const prevBtn = document.getElementById('carousel-prev');
+        const nextBtn = document.getElementById('carousel-next');
+
+        if(nextBtn && prevBtn && carousel) {
+            nextBtn.addEventListener('click', () => {
+                carousel.scrollLeft += 350;
+            });
+            prevBtn.addEventListener('click', () => {
+                carousel.scrollLeft -= 350;
+            });
+        }
+
+        // Scroll reveal logic for images
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('translate-y-12');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'ease-out');
+        });
+    </script>
+</body></html>
